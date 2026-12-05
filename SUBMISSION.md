@@ -3,7 +3,7 @@
 **Candidate Name:** Soniya Dattatray Kuchekar
 **Institution & Roll Identifier:** Vellore Institute of Technology, Bhopal | 23BHI10033
 **GitHub Repository Link:** <https://github.com/soniyakuchekar71/yubi-challenge-4>
-**Target Commit Hash:** <PASTE-FINAL-COMMIT-SHA>
+**Target Commit Hash:** b81a6daed895b15cdc3f220ea678a1eaf90873c7
 
 ## 1. Problem Definition
 Autonomous voice agents make ~100,000 collection/reminder calls a day; humans cannot review them. I built the *auditor*, not the agent: a system that checks every call against 10 precise, machine-checkable policy invariants (calling hours, disclosures, identity verification, third-party privacy, threats, false claims, PII, do-not-call, call frequency), reports evidence with severity, and monitors for regressions.
