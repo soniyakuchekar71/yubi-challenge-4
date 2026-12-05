@@ -2,7 +2,7 @@
 
 **Candidate Name:** Soniya Dattatray Kuchekar
 **Institution & Roll Identifier:** Vellore Institute of Technology, Bhopal | 23BHI10033
-**GitHub Repository Link:** <PASTE-YOUR-REPO-URL>
+**GitHub Repository Link:** <https://github.com/soniyakuchekar71/yubi-challenge-4>
 **Target Commit Hash:** <PASTE-FINAL-COMMIT-SHA>
 
 ## 1. Problem Definition
